@@ -4,7 +4,7 @@
  "id:link": "chainlink",
  "id:ondo": "ondo-finance",
  "dd:injective-protocol": {
-  "t": 1795911438.7346148,
+  "t": 1795938293.2348137,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -22,9 +22,9 @@
    },
    "facts": {
     "name": "Injective",
-    "market_cap": 627032855,
-    "fdv": 627032855,
-    "volume": 37162669,
+    "market_cap": 614899471,
+    "fdv": 614899471,
+    "volume": 38470064,
     "website": [
      "https://injective.com"
     ],
@@ -52,7 +52,7 @@
   }
  },
  "dd:solana": {
-  "t": 1795911441.0408099,
+  "t": 1795938296.5156548,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -66,9 +66,9 @@
    },
    "facts": {
     "name": "Solana",
-    "market_cap": 41670495579,
-    "fdv": 44900141318,
-    "volume": 1444336693,
+    "market_cap": 42018107479,
+    "fdv": 45274803720,
+    "volume": 1324098652,
     "website": [
      "https://solana.com/"
     ],
@@ -88,7 +88,7 @@
   }
  },
  "dd:chainlink": {
-  "t": 1795911443.7599723,
+  "t": 1795938299.5707824,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -106,9 +106,9 @@
    },
    "facts": {
     "name": "Chainlink",
-    "market_cap": 6922026955,
-    "fdv": 9026572630,
-    "volume": 138332654,
+    "market_cap": 7124038820,
+    "fdv": 9290003384,
+    "volume": 154230529,
     "website": [
      "https://chain.link/"
     ],
@@ -218,7 +218,7 @@
   }
  },
  "dd:ondo-finance": {
-  "t": 1795911446.3113651,
+  "t": 1795938303.2735126,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -237,9 +237,9 @@
    },
    "facts": {
     "name": "Ondo",
-    "market_cap": 1418056202,
-    "fdv": 2912219985,
-    "volume": 70398690,
+    "market_cap": 1329331674,
+    "fdv": 2730009052,
+    "volume": 114990473,
     "website": [
      "https://ondo.foundation/"
     ],
@@ -384,7 +384,7 @@
   }
  },
  "dd:zcash": {
-  "t": 1795891438.6063592,
+  "t": 1795938258.5291648,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -399,9 +399,9 @@
    },
    "facts": {
     "name": "Zcash",
-    "market_cap": 12277122143,
-    "fdv": 12277138251,
-    "volume": 433084956,
+    "market_cap": 12294685873,
+    "fdv": 12294706498,
+    "volume": 321856487,
     "website": [
      "https://z.cash/"
     ],
@@ -421,7 +421,7 @@
   }
  },
  "dd:uniswap": {
-  "t": 1795891415.4170299,
+  "t": 1795938234.6491368,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -437,9 +437,9 @@
    },
    "facts": {
     "name": "Uniswap",
-    "market_cap": 2830892546,
-    "fdv": 4128585827,
-    "volume": 178578020,
+    "market_cap": 2840664601,
+    "fdv": 4142837433,
+    "volume": 102740555,
     "website": [
      "https://uniswap.org/"
     ],
@@ -476,7 +476,7 @@
   }
  },
  "dd:bitcoin": {
-  "t": 1795891412.5162385,
+  "t": 1795938231.3303936,
   "v": {
    "level": "LOW",
    "points": 0.0,
@@ -489,9 +489,9 @@
    },
    "facts": {
     "name": "Bitcoin",
-    "market_cap": 1195687069953,
-    "fdv": 1195687069953,
-    "volume": 15871242124,
+    "market_cap": 1196863773383,
+    "fdv": 1196863773383,
+    "volume": 12116693319,
     "website": [
      "http://www.bitcoin.org"
     ],
@@ -764,7 +764,7 @@
  },
  "id:hbar": "hedera-hashgraph",
  "dd:hedera-hashgraph": {
-  "t": 1795911451.4346645,
+  "t": 1795938308.8741298,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -778,9 +778,9 @@
    },
    "facts": {
     "name": "Hedera",
-    "market_cap": 2310530311,
-    "fdv": 2606198991,
-    "volume": 33263762,
+    "market_cap": 2298229089,
+    "fdv": 2592323821,
+    "volume": 27672599,
     "website": [
      "https://www.hedera.com/"
     ],
@@ -815,7 +815,7 @@
  "id:zcash": "zcash",
  "id:atom": "cosmos",
  "dd:aerodrome-finance": {
-  "t": 1795891418.1487477,
+  "t": 1795938237.9619436,
   "v": {
    "level": "HIGH",
    "points": 7.5,
@@ -836,9 +836,9 @@
    },
    "facts": {
     "name": "Aerodrome Finance",
-    "market_cap": 85702055,
-    "fdv": 764000642,
-    "volume": 8648176,
+    "market_cap": 84511694,
+    "fdv": 753445122,
+    "volume": 8217962,
     "website": [
      "https://aerodrome.finance/"
     ],
@@ -860,7 +860,7 @@
   }
  },
  "dd:cosmos": {
-  "t": 1795891442.2842429,
+  "t": 1795938262.1075573,
   "v": {
    "level": "MEDIUM",
    "points": 2.5,
@@ -878,9 +878,9 @@
    },
    "facts": {
     "name": "Cosmos Hub",
-    "market_cap": 646621669,
-    "fdv": 646621669,
-    "volume": 24399551,
+    "market_cap": 633619642,
+    "fdv": 633619642,
+    "volume": 22543572,
     "website": [
      "http://cosmos.network/"
     ],
@@ -911,7 +911,7 @@
   }
  },
  "dd:ethereum": {
-  "t": 1795891448.1965537,
+  "t": 1795938269.3395934,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -926,9 +926,9 @@
    },
    "facts": {
     "name": "Ethereum",
-    "market_cap": 201311590149,
-    "fdv": 201311590149,
-    "volume": 7116917175,
+    "market_cap": 201930616000,
+    "fdv": 201930616000,
+    "volume": 5684288152,
     "website": [
      "https://www.ethereum.org/"
     ],
@@ -948,7 +948,7 @@
   }
  },
  "dd:sui": {
-  "t": 1795891401.8604476,
+  "t": 1795938219.270715,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -962,9 +962,9 @@
    },
    "facts": {
     "name": "Sui",
-    "market_cap": 2723105198,
-    "fdv": 6579068736,
-    "volume": 151939479,
+    "market_cap": 2705397158,
+    "fdv": 6536285809,
+    "volume": 148584329,
     "website": [
      "https://sui.io/"
     ],
@@ -986,7 +986,7 @@
   }
  },
  "dd:sei-network": {
-  "t": 1795891404.3331141,
+  "t": 1795938222.6970787,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -999,9 +999,9 @@
    },
    "facts": {
     "name": "Sei",
-    "market_cap": 250102771,
-    "fdv": 371439758,
-    "volume": 30279400,
+    "market_cap": 245180641,
+    "fdv": 364129665,
+    "volume": 21283755,
     "website": [
      "https://www.sei.io"
     ],
@@ -1021,7 +1021,7 @@
   }
  },
  "dd:bittensor": {
-  "t": 1795891424.671092,
+  "t": 1795938244.3317757,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1035,9 +1035,9 @@
    },
    "facts": {
     "name": "Bittensor",
-    "market_cap": 2127499803,
-    "fdv": 2127499803,
-    "volume": 72346052,
+    "market_cap": 2123984803,
+    "fdv": 2123984803,
+    "volume": 58512590,
     "website": [
      "https://bittensor.com/"
     ],
@@ -1057,7 +1057,7 @@
   }
  },
  "dd:render-token": {
-  "t": 1795891433.5539432,
+  "t": 1795938253.410344,
   "v": {
    "level": "MEDIUM",
    "points": 3.5,
@@ -1076,9 +1076,9 @@
    },
    "facts": {
     "name": "Render",
-    "market_cap": 739953195,
-    "fdv": 747769987,
-    "volume": 26167294,
+    "market_cap": 732458703,
+    "fdv": 740196324,
+    "volume": 19036160,
     "website": [
      "http://renderfoundation.com"
     ],
@@ -1101,7 +1101,7 @@
   }
  },
  "dd:ripple": {
-  "t": 1795891435.5952144,
+  "t": 1795938255.7080278,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1115,9 +1115,9 @@
    },
    "facts": {
     "name": "XRP",
-    "market_cap": 59621278030,
-    "fdv": 93853695034,
-    "volume": 852242415,
+    "market_cap": 59265510286,
+    "fdv": 93293658107,
+    "volume": 715863334,
     "website": [
      "https://ripple.com/currency/"
     ],
@@ -1149,7 +1149,7 @@
  "tick:zcash": "ZEC",
  "idt:zcash": 1790171746.2165124,
  "dd:canton-network": {
-  "t": 1795891408.1333456,
+  "t": 1795938226.9418452,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -1164,9 +1164,9 @@
    },
    "facts": {
     "name": "Canton",
-    "market_cap": 2967698891,
-    "fdv": 2967698891,
-    "volume": 8958110,
+    "market_cap": 2914945670,
+    "fdv": 2914945670,
+    "volume": 8147316,
     "website": [
      "https://www.canton.network/"
     ],
@@ -1183,7 +1183,7 @@
   }
  },
  "dd:akash-network": {
-  "t": 1795891420.2723572,
+  "t": 1795938239.9252956,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1196,9 +1196,9 @@
    },
    "facts": {
     "name": "Akash Network",
-    "market_cap": 143754380,
-    "fdv": 143754549,
-    "volume": 1095577,
+    "market_cap": 139004004,
+    "fdv": 139004314,
+    "volume": 1412318,
     "website": [
      "https://akash.network"
     ],
@@ -1222,7 +1222,7 @@
   }
  },
  "dd:hyperliquid": {
-  "t": 1795891428.5777895,
+  "t": 1795938248.4320717,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -1237,9 +1237,9 @@
    },
    "facts": {
     "name": "Hyperliquid",
-    "market_cap": 14838716725,
-    "fdv": 59304564524,
-    "volume": 575577862,
+    "market_cap": 14992206679,
+    "fdv": 59918457715,
+    "volume": 472985317,
     "website": [
      "https://app.hyperliquid.xyz/trade"
     ],
@@ -1271,7 +1271,7 @@
  "id:shib": "shiba-inu",
  "idt:shib": 1790172691.1545615,
  "dd:shiba-inu": {
-  "t": 1795911448.6778448,
+  "t": 1795938306.4139342,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1288,9 +1288,9 @@
    },
    "facts": {
     "name": "Shiba Inu",
-    "market_cap": 2095453617,
-    "fdv": 2096369718,
-    "volume": 31876398,
+    "market_cap": 2093275292,
+    "fdv": 2094190441,
+    "volume": 27047903,
     "website": [
      "https://shibatoken.com/"
     ],
@@ -1314,7 +1314,7 @@
  "id:ltc": "litecoin",
  "idt:ltc": 1790206446.5888786,
  "dd:litecoin": {
-  "t": 1795891445.50879,
+  "t": 1795938266.101986,
   "v": {
    "level": "LOW",
    "points": 0.0,
@@ -1327,9 +1327,9 @@
    },
    "facts": {
     "name": "Litecoin",
-    "market_cap": 3395106649,
-    "fdv": 3395119728,
-    "volume": 171570662,
+    "market_cap": 3389715646,
+    "fdv": 3389661784,
+    "volume": 128024735,
     "website": [
      "http://litecoin.org"
     ],
@@ -1458,7 +1458,7 @@
   }
  },
  "dd:world-liberty-financial": {
-  "t": 1795891488.4737403,
+  "t": 1795938316.6221619,
   "v": {
    "level": "MEDIUM",
    "points": 3.5,
@@ -1476,9 +1476,9 @@
    },
    "facts": {
     "name": "World Liberty Financial",
-    "market_cap": 515943253,
-    "fdv": 1574456114,
-    "volume": 542792877,
+    "market_cap": 561569367,
+    "fdv": 1713687610,
+    "volume": 342402350,
     "website": [
      "https://www.worldlibertyfinancial.com/"
     ],
@@ -1712,7 +1712,7 @@
  "id:qnt": "quant-network",
  "idt:qnt": 1790261248.4923754,
  "dd:quant-network": {
-  "t": 1795891451.3462012,
+  "t": 1795938273.2661426,
   "v": {
    "level": "MEDIUM",
    "points": 2.5,
@@ -1731,9 +1731,9 @@
    },
    "facts": {
     "name": "Quant",
-    "market_cap": 2050967453,
-    "fdv": 2058902221,
-    "volume": 37263709,
+    "market_cap": 2036213411,
+    "fdv": 2044091098,
+    "volume": 33792084,
     "website": [
      "https://www.quant.network"
     ],
@@ -2425,7 +2425,7 @@
   }
  },
  "dd:ether-fi": {
-  "t": 1795891517.0371003,
+  "t": 1795938337.7141879,
   "v": {
    "level": "MEDIUM",
    "points": 4.0,
@@ -2444,9 +2444,9 @@
    },
    "facts": {
     "name": "Ether.fi",
-    "market_cap": 423208230,
-    "fdv": 423208230,
-    "volume": 15025015,
+    "market_cap": 416904583,
+    "fdv": 416904583,
+    "volume": 11080943,
     "website": [
      "https://www.ether.fi/"
     ],
@@ -2938,7 +2938,7 @@
  "id:tig": "the-innovation-game",
  "idt:tig": 1790861060.9353123,
  "dd:the-innovation-game": {
-  "t": 1795891457.0249927,
+  "t": 1795938279.5163143,
   "v": {
    "level": "HIGH",
    "points": 6.5,
@@ -2958,9 +2958,9 @@
    },
    "facts": {
     "name": "The Innovation Game",
-    "market_cap": 13131594,
-    "fdv": 17465247,
-    "volume": 374025,
+    "market_cap": 12383250,
+    "fdv": 16469937,
+    "volume": 415425,
     "website": [
      "https://www.tig.foundation/"
     ],
@@ -3022,13 +3022,13 @@
   }
  },
  "dd:pearl-2": {
-  "t": 1795833278.4263077,
+  "t": 1795938333.1072533,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
    "flags": [
     "Team not verified yet - check founders' real names, LinkedIn, past projects",
-    "FDV is 5.4x market cap - heavy future dilution"
+    "FDV is 5.3x market cap - heavy future dilution"
    ],
    "checks": {
     "team": null,
@@ -3037,9 +3037,9 @@
    },
    "facts": {
     "name": "Pearl",
-    "market_cap": 645742748,
-    "fdv": 3454765824,
-    "volume": 17634498,
+    "market_cap": 654366533,
+    "fdv": 3489882163,
+    "volume": 9792946,
     "website": [
      "https://pearlresearch.ai/"
     ],
@@ -3114,7 +3114,7 @@
  "id:secz": "securitize-corp",
  "idt:secz": 1790865592.5247884,
  "dd:securitize-corp": {
-  "t": 1795891462.161964,
+  "t": 1795938284.558121,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -3464,7 +3464,7 @@
   }
  },
  "dd:meteora": {
-  "t": 1795891499.8181405,
+  "t": 1795938323.4846601,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -3478,9 +3478,9 @@
    },
    "facts": {
     "name": "Meteora",
-    "market_cap": 102498177,
-    "fdv": 178951030,
-    "volume": 7374559,
+    "market_cap": 94891306,
+    "fdv": 165646411,
+    "volume": 9483498,
     "website": [
      "https://www.meteora.ag/"
     ],
@@ -4190,7 +4190,7 @@
   }
  },
  "dd:monad": {
-  "t": 1795891495.4274802,
+  "t": 1795938319.1066985,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -4204,9 +4204,9 @@
    },
    "facts": {
     "name": "Monad",
-    "market_cap": 246125831,
-    "fdv": 971117682,
-    "volume": 20570163,
+    "market_cap": 239279024,
+    "fdv": 943090492,
+    "volume": 18001090,
     "website": [
      "https://www.monad.xyz/"
     ],
@@ -4442,7 +4442,7 @@
  "id:ninjacat": "ninjacat-2",
  "idt:ninjacat": 1791674029.3011968,
  "dd:ninjacat-2": {
-  "t": 1795891466.1792622,
+  "t": 1795938288.6987545,
   "v": {
    "level": "MEDIUM",
    "points": 3.5,
@@ -4457,9 +4457,9 @@
    },
    "facts": {
     "name": "ninjacat",
-    "market_cap": 269668,
-    "fdv": 269668,
-    "volume": 19857.98,
+    "market_cap": 349521,
+    "fdv": 349521,
+    "volume": 30892,
     "website": [
      "https://ninjacat.tech/"
     ],
@@ -5451,7 +5451,7 @@
   }
  },
  "dd:grass": {
-  "t": 1794439967.6906068,
+  "t": 1795938354.1374302,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -5461,14 +5461,13 @@
    ],
    "checks": {
     "team": null,
-    "code": false,
-    "liquidity": true
+    "code": false
    },
    "facts": {
     "name": "Grass",
-    "market_cap": 324774574,
-    "fdv": 449849900,
-    "volume": 18766425,
+    "market_cap": 249657944,
+    "fdv": 345804784,
+    "volume": 10481624,
     "website": [
      "https://grass.io/"
     ],
@@ -5574,7 +5573,7 @@
   }
  },
  "dd:official-trump": {
-  "t": 1795891502.7898893,
+  "t": 1795938330.4756641,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -5588,9 +5587,9 @@
    },
    "facts": {
     "name": "Official Trump",
-    "market_cap": 218972592,
-    "fdv": 745139197,
-    "volume": 174664185,
+    "market_cap": 218367200,
+    "fdv": 743079114,
+    "volume": 135668665,
     "website": [
      "https://gettrumpmemes.com/"
     ],
@@ -6269,7 +6268,7 @@
   }
  },
  "dd:layerzero": {
-  "t": 1795776374.444969,
+  "t": 1795938349.0464234,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -6287,9 +6286,9 @@
    },
    "facts": {
     "name": "LayerZero",
-    "market_cap": 445726870,
-    "fdv": 1114383682,
-    "volume": 69951044,
+    "market_cap": 419169990,
+    "fdv": 1047987521,
+    "volume": 27054875,
     "website": [
      "https://layerzero.network/"
     ],
@@ -8350,7 +8349,7 @@
   }
  },
  "dd:impossible-cloud-network-token": {
-  "t": 1795833260.337228,
+  "t": 1795938340.2395892,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -8368,9 +8367,9 @@
    },
    "facts": {
     "name": "Impossible Cloud Network Token",
-    "market_cap": 73354973,
-    "fdv": 202953507,
-    "volume": 9577997,
+    "market_cap": 79457355,
+    "fdv": 219837159,
+    "volume": 7184392,
     "website": [
      "https://www.icn.global/"
     ],
@@ -8393,7 +8392,7 @@
   }
  },
  "dd:beldex": {
-  "t": 1795891510.7892742,
+  "t": 1795938326.3436928,
   "v": {
    "level": "MEDIUM",
    "points": 3.5,
@@ -8412,9 +8411,9 @@
    },
    "facts": {
     "name": "Beldex",
-    "market_cap": 509365762,
-    "fdv": 643145752,
-    "volume": 6572859,
+    "market_cap": 447940673,
+    "fdv": 565586836,
+    "volume": 5595807,
     "website": [
      "https://www.beldex.io/"
     ],
@@ -8508,7 +8507,7 @@
   }
  },
  "dd:eigenlayer": {
-  "t": 1795891507.4795933,
+  "t": 1795938351.6384554,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -8528,9 +8527,9 @@
    },
    "facts": {
     "name": "EigenCloud (prev. EigenLayer)",
-    "market_cap": 107128674,
-    "fdv": 195143223,
-    "volume": 7083044,
+    "market_cap": 106379711,
+    "fdv": 193778599,
+    "volume": 6660077,
     "website": [
      "https://www.eigencloud.xyz/"
     ],
@@ -8546,6 +8545,43 @@
     "platforms": {
      "ethereum": "0xec53bf9167f50cdeb3ae105f56099aaab9061f83",
      "base": "0x2081ab0d9ec9e4303234ab26d86b20b3367946ee"
+    }
+   }
+  }
+ },
+ "dd:zebec-network": {
+  "t": 1795938344.4813452,
+  "v": {
+   "level": "LOW",
+   "points": 1.0,
+   "flags": [
+    "Team not verified yet - check founders' real names, LinkedIn, past projects"
+   ],
+   "checks": {
+    "team": null,
+    "code": true
+   },
+   "facts": {
+    "name": "Zebec Network",
+    "market_cap": 161063980,
+    "fdv": 161063980,
+    "volume": 7169999,
+    "website": [
+     "https://zebec.io/"
+    ],
+    "github": [
+     "https://github.com/Zebec-protocol"
+    ],
+    "twitter": "Zebec_HQ",
+    "genesis": null,
+    "categories": [
+     "Decentralized Finance (DeFi)",
+     "Solana Ecosystem",
+     "Real World Assets (RWA)",
+     "Payment Solutions"
+    ],
+    "platforms": {
+     "solana": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
     }
    }
   }

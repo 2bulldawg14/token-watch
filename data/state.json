@@ -101,7 +101,7 @@
   "hit_below": true,
   "hit_above": false,
   "risk": "MEDIUM",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-11-14"
@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Solana reach $170 in November?": 0,
    "Will Solana reach $180 in November?": 0,
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana dip to $50 in November?": 1
+   "Will Solana dip to $50 in November?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -129,10 +129,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
+   "Will Chainlink reach $20 by December 31, 2026?": 1,
    "Will Chainlink reach $18 by December 31, 2026?": 1,
-   "Will Chainlink reach $20 by December 31, 2026?": 2,
    "Will Chainlink reach $26 by December 31, 2026?": 2,
-   "Will Chainlink reach $22 by December 31, 2026?": 3
+   "Will Chainlink reach $22 by December 31, 2026?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -148,16 +148,16 @@
   "below_stop": false,
   "macd_day": "2026-11-26"
  },
- "_discovery_t": 1795993353.1965935,
+ "_discovery_t": 1796054003.1836545,
  "_report_week": "2026-W49",
- "_export_t": 1795993402.4968922,
+ "_export_t": 1796012356.553808,
  "_tg_offset": 218529302,
  "HBAR": {
   "seen_news": [],
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-11-26"
@@ -171,8 +171,8 @@
   "odds": {
    "Will Sui reach $2.00 before 2027?": 3,
    "Will Sui reach $1.80 before 2027?": 4,
-   "Will Sui reach $1.40 before 2027?": 6,
-   "Will Sui dip to $0.40 before 2027?": 14
+   "Will Sui dip to $0.40 before 2027?": 14,
+   "Will Sui reach $1.40 before 2027?": 6
   },
   "in_zone2": false,
   "below_stop": false,
@@ -198,7 +198,7 @@
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $250,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $200,000 by December 31, 2026?": 0
+   "Will Bitcoin dip to $50,000 by December 31, 2026?": 33
   },
   "in_zone2": false,
   "below_stop": false,
@@ -212,8 +212,8 @@
   "signal": "TRIM",
   "odds": {
    "Will Ethereum reach $10,000 by December 31, 2026?": 0,
-   "Will Ethereum reach $5,000 by December 31, 2026?": 1,
    "Will Ethereum reach $4,500 by December 31, 2026?": 1,
+   "Will Ethereum reach $5,000 by December 31, 2026?": 1,
    "Will Ethereum reach $6,000 by December 31, 2026?": 1
   },
   "in_zone2": false,
@@ -235,14 +235,14 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-11-25"
  },
  "RENDER": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -255,12 +255,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
-   "Will XRP reach $3.00 in November?": 0,
    "Will XRP reach $8.00 by December 31, 2026?": 0,
+   "Will XRP reach $5.00 by December 31, 2026?": 1,
    "Will XRP reach $6.00 by December 31, 2026?": 0,
-   "Will XRP reach $5.00 by December 31, 2026?": 1
+   "Will XRP reach $3.00 in November?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -268,7 +268,7 @@
  },
  "ATOM": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -279,7 +279,7 @@
  "_sellst": {
   "INJ": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1286,7 +1286,7 @@
   },
   "SYRUP": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1507,6 +1507,13 @@
    "in_sell": true,
    "below": false,
    "hit_t": false
+  },
+  "EUL": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1584,7 +1591,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -1602,7 +1609,7 @@
    "Will UNI reach $15.50 by December 31, 2026?": 2,
    "Will UNI reach $12.50 by December 31, 2026?": 3,
    "Will UNI reach $14.00 by December 31, 2026?": 3,
-   "Will UNI dip to $3.00 by December 31, 2026?": 15
+   "Will UNI dip to $3.00 by December 31, 2026?": 13
   },
   "macd_day": "2026-11-27"
  },
@@ -1610,10 +1617,10 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-11-23"
  },
  "HYPE": {
@@ -1636,17 +1643,17 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
    "Will Zcash dip to $50 by December 31, 2026?": 2,
-   "Will Zcash reach $2000 by December 31, 2026?": 3,
-   "Will Zcash dip to $100 by December 31, 2026?": 2,
-   "Will Zcash dip to $200 by December 31, 2026?": 3
+   "Will Zcash reach $2000 by December 31, 2026?": 2,
+   "Will Zcash dip to $100 by December 31, 2026?": 3,
+   "Will Zcash dip to $200 by December 31, 2026?": 5
   },
-  "macd_day": "2026-11-04"
+  "macd_day": "2026-11-30"
  },
  "SHIB": {
   "seen_news": [],
@@ -1665,7 +1672,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-26"
  },
  "_disc_seen": {
@@ -1676,7 +1683,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1796012354.3143373,
+ "_saved_t": 1796054052.6050909,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1685,9 +1692,9 @@
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
-  "macd_day": "2026-10-09"
+  "macd_day": "2026-11-30"
  },
- "_wl_cursor": 6,
+ "_wl_cursor": 0,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,
@@ -1695,26 +1702,6 @@
  },
  "SPCX": {
   "seen_news": [
-   "143099948",
-   "143100033",
-   "139762682",
-   "143100034",
-   "143100042",
-   "143100857",
-   "143100035",
-   "143100025",
-   "143100047",
-   "143100318",
-   "143100852",
-   "143099061",
-   "143099059",
-   "143097381",
-   "143098574",
-   "143099063",
-   "143098547",
-   "143097642",
-   "143101903",
-   "143102206",
    "143103352",
    "143103136",
    "143103454",
@@ -1994,7 +1981,27 @@
    "144175824",
    "144174750",
    "144174751",
-   "144174752"
+   "144174752",
+   "144234424",
+   "144234422",
+   "144234982",
+   "144234425",
+   "144234971",
+   "144233737",
+   "144234426",
+   "144233738",
+   "144233739",
+   "144233694",
+   "144233735",
+   "144233500",
+   "144233455",
+   "144234429",
+   "144232976",
+   "144233742",
+   "144232398",
+   "144233743",
+   "144233292",
+   "144232183"
   ],
   "_ins": "|Shotwell Gwynne",
   "in_zone2": false,
@@ -2070,30 +2077,31 @@
    "144057598",
    "139941321",
    "140108709",
-   "144132830"
+   "144132830",
+   "144233778",
+   "144235192",
+   "144234288",
+   "144234265",
+   "144234182",
+   "144234183",
+   "144234136",
+   "144200290",
+   "144208953",
+   "144176890",
+   "144208904",
+   "144209158"
   ],
   "_ins": "|Enguent Jean-Pierre",
   "in_zone2": false,
   "below_stop": false,
   "in_zone": false,
   "rsi_band": "mid",
-  "risk": "MEDIUM",
+  "risk": "LOW",
   "signal": "TRIM",
   "macd_day": "2026-11-20"
  },
  "RKLB": {
   "seen_news": [
-   "142930919",
-   "142927159",
-   "142927659",
-   "142923292",
-   "142946349",
-   "142945401",
-   "142922522",
-   "142927660",
-   "142949395",
-   "142948275",
-   "143007234",
    "143003223",
    "143006390",
    "143006444",
@@ -2382,7 +2390,18 @@
    "144153020",
    "144135652",
    "144131004",
-   "144126963"
+   "144126963",
+   "144233694",
+   "144234221",
+   "144235002",
+   "144235003",
+   "144232961",
+   "144231778",
+   "144233328",
+   "144224884",
+   "144210953",
+   "144224893",
+   "144209154"
   ],
   "_ins": "dump|Armagno Nina,Kampani Arjun,Klein Frank,Spice Adam C.",
   "in_zone2": false,
@@ -2564,7 +2583,7 @@
   "_ins": "|Stevens David Todd",
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",

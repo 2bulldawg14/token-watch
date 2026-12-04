@@ -39,11 +39,11 @@
   {
    "key": "btc_bear",
    "text": "Bitcoin was below its 200-day average (bear regime)",
-   "n": 7,
+   "n": 8,
    "wins": 1,
-   "avg": -6.561428571428571,
+   "avg": -5.61125,
    "points": -12,
-   "block": false
+   "block": true
   },
   {
    "key": "sell_pressure",
@@ -57,10 +57,10 @@
   {
    "key": "scam_medium",
    "text": "Scam check was MEDIUM risk",
-   "n": 29,
+   "n": 30,
    "wins": 9,
-   "avg": -2.749655172413793,
-   "points": -6.1,
+   "avg": -2.6233333333333335,
+   "points": -6.4,
    "block": false
   },
   {
@@ -74,29 +74,29 @@
   }
  ],
  "mult": {
-  "technical": 0.77,
+  "technical": 0.78,
   "flows": 1.04,
   "macro": 1.02,
   "markets": 1.0,
-  "fundamental": 1.04
+  "fundamental": 1.06
  },
- "graded": 98,
- "t": "2026-12-03 03:08 UTC",
+ "graded": 99,
+ "t": "2026-12-04 04:35 UTC",
  "scorecard": {
-  "closed": 99,
-  "wins": 34,
-  "avg": -5.11,
-  "held": 4.8,
+  "closed": 100,
+  "wins": 35,
+  "avg": -5.05,
+  "held": 4.7,
   "gave_back": 4
  },
  "sells": {
   "signal": {
-   "n": 86,
+   "n": 87,
    "reviewed": 84,
    "early": 5,
    "good": 20,
    "after": -0.1,
-   "ret": -6.77,
+   "ret": -6.68,
    "text": "signal turned TRIM/SELL"
   },
   "zone": {

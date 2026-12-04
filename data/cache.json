@@ -4,7 +4,7 @@
  "id:link": "chainlink",
  "id:ondo": "ondo-finance",
  "dd:injective-protocol": {
-  "t": 1796358806.8936448,
+  "t": 1796392614.9516652,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -22,9 +22,9 @@
    },
    "facts": {
     "name": "Injective",
-    "market_cap": 621790746,
-    "fdv": 621790746,
-    "volume": 188946686,
+    "market_cap": 630230906,
+    "fdv": 630230906,
+    "volume": 151390031,
     "website": [
      "https://injective.com"
     ],
@@ -52,7 +52,7 @@
   }
  },
  "dd:solana": {
-  "t": 1796358812.2477825,
+  "t": 1796392618.5275512,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -66,9 +66,9 @@
    },
    "facts": {
     "name": "Solana",
-    "market_cap": 40235387117,
-    "fdv": 43336603270,
-    "volume": 9723545478,
+    "market_cap": 39341213894,
+    "fdv": 42373608699,
+    "volume": 7206649191,
     "website": [
      "https://solana.com/"
     ],
@@ -88,7 +88,7 @@
   }
  },
  "dd:chainlink": {
-  "t": 1796358815.9064205,
+  "t": 1796392622.2467072,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -101,13 +101,14 @@
     "age": true,
     "tax": true,
     "owner": true,
-    "holders": true
+    "holders": true,
+    "liquidity": true
    },
    "facts": {
     "name": "Chainlink",
-    "market_cap": 6558306234,
-    "fdv": 8552267701,
-    "volume": 608925460,
+    "market_cap": 6566424847,
+    "fdv": 8562854665,
+    "volume": 427068858,
     "website": [
      "https://chain.link/"
     ],
@@ -217,7 +218,7 @@
   }
  },
  "dd:ondo-finance": {
-  "t": 1796358818.442831,
+  "t": 1796392625.2305143,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -236,9 +237,9 @@
    },
    "facts": {
     "name": "Ondo",
-    "market_cap": 1285938581,
-    "fdv": 2640893942,
-    "volume": 162397228,
+    "market_cap": 1253711306,
+    "fdv": 2574709743,
+    "volume": 123750967,
     "website": [
      "https://ondo.foundation/"
     ],
@@ -763,7 +764,7 @@
  },
  "id:hbar": "hedera-hashgraph",
  "dd:hedera-hashgraph": {
-  "t": 1796358824.340559,
+  "t": 1796392631.923643,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -777,9 +778,9 @@
    },
    "facts": {
     "name": "Hedera",
-    "market_cap": 2196621682,
-    "fdv": 2477715057,
-    "volume": 160216943,
+    "market_cap": 2146490018,
+    "fdv": 2421168233,
+    "volume": 131754932,
     "website": [
      "https://www.hedera.com/"
     ],
@@ -1270,7 +1271,7 @@
  "id:shib": "shiba-inu",
  "idt:shib": 1790172691.1545615,
  "dd:shiba-inu": {
-  "t": 1796358822.2050745,
+  "t": 1796392629.0986605,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1287,9 +1288,9 @@
    },
    "facts": {
     "name": "Shiba Inu",
-    "market_cap": 2046044635,
-    "fdv": 2046939196,
-    "volume": 86002950,
+    "market_cap": 2033842738,
+    "fdv": 2034731964,
+    "volume": 69923771,
     "website": [
      "https://shibatoken.com/"
     ],

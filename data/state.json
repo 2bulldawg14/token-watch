@@ -96,25 +96,25 @@
  },
  "INJ": {
   "seen_news": [],
-  "in_zone": true,
-  "rsi_band": "low",
+  "in_zone": false,
+  "rsi_band": "mid",
   "hit_below": true,
   "hit_above": false,
   "risk": "MEDIUM",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-03"
  },
  "SOL": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana reach $300 by December 31, 2026?": 0,
+   "Will Solana reach $300 by December 31, 2026?": 1,
    "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana dip to $20 by December 31, 2026?": 5
   },
@@ -124,7 +124,7 @@
  },
  "LINK": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
   "signal": "TRIM",
@@ -140,7 +140,7 @@
  },
  "ONDO": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -148,16 +148,16 @@
   "below_stop": false,
   "macd_day": "2026-11-26"
  },
- "_discovery_t": 1796441363.922977,
+ "_discovery_t": 1796523071.0892787,
  "_report_week": "2026-W49",
- "_export_t": 1796474203.801068,
+ "_export_t": 1796504135.2437623,
  "_tg_offset": 218529302,
  "HBAR": {
   "seen_news": [],
   "in_zone": false,
-  "rsi_band": "low",
+  "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-05"
@@ -167,7 +167,7 @@
   "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Sui reach $2.00 before 2027?": 2,
    "Will Sui reach $1.40 before 2027?": 4,
@@ -180,17 +180,17 @@
  },
  "SEI": {
   "seen_news": [],
-  "in_zone": true,
-  "rsi_band": "low",
+  "in_zone": false,
+  "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-05"
  },
  "BTC": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
   "signal": "SELL / AVOID",
@@ -206,7 +206,7 @@
  },
  "ETH": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
   "signal": "SELL / AVOID",
@@ -232,7 +232,7 @@
  },
  "TAO": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "LOW",
   "signal": "TRIM",
@@ -279,7 +279,7 @@
  "_sellst": {
   "INJ": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1546,7 +1546,7 @@
   "QRL": {
    "seen": true,
    "bad": true,
-   "in_sell": false,
+   "in_sell": true,
    "below": false,
    "hit_t": false
   },
@@ -1558,6 +1558,13 @@
    "hit_t": false
   },
   "JTO": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
+  },
+  "STABLE": {
    "seen": true,
    "bad": true,
    "in_sell": false,
@@ -1684,7 +1691,7 @@
    "Will Hyperliquid reach $100 by December 31, 2026?": 6,
    "Will Hyperliquid reach $200 by December 31, 2026?": 1,
    "Will Hyperliquid reach $150 by December 31, 2026?": 2,
-   "Will Hyperliquid dip to $12 by December 31, 2026?": 1
+   "Will Hyperliquid dip to $16 by December 31, 2026?": 2
   },
   "macd_day": "2026-11-28"
  },
@@ -1695,7 +1702,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Zcash reach $2000 by December 31, 2026?": 6,
    "Will Zcash dip to $50 by December 31, 2026?": 2,
@@ -1732,7 +1739,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1796504132.5355606,
+ "_saved_t": 1796523112.8654776,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1743,7 +1750,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 1,
+ "_wl_cursor": 0,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,
@@ -2555,7 +2562,7 @@
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
-  "macd_day": "2026-12-05"
+  "macd_day": "2026-12-06"
  },
  "FIGR": {
   "seen_news": [
@@ -2629,7 +2636,7 @@
    "144125785",
    "144154226"
   ],
-  "_ins": "|Stevens David Todd",
+  "_ins": "|Kgil Minchung,Stevens David Todd",
   "in_zone2": false,
   "below_stop": false,
   "in_zone": false,
@@ -2642,10 +2649,10 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-22"
  }
 }

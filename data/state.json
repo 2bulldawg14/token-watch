@@ -111,16 +111,16 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
+   "Will Solana reach $160 in December?": 1,
    "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana reach $220 by December 31, 2026?": 0,
-   "Will Solana reach $160 in December?": 1,
    "Will Solana reach $600 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-12-05"
+  "macd_day": "2026-12-10"
  },
  "LINK": {
   "seen_news": [],
@@ -148,9 +148,9 @@
   "below_stop": false,
   "macd_day": "2026-11-26"
  },
- "_discovery_t": 1796854433.8347123,
+ "_discovery_t": 1796898715.3929782,
  "_report_week": "2026-W50",
- "_export_t": 1796799074.103932,
+ "_export_t": 1796854478.765133,
  "_tg_offset": 218529302,
  "HBAR": {
   "seen_news": [],
@@ -167,12 +167,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Sui reach $1.40 before 2027?": 2,
    "Will Sui reach $2.00 before 2027?": 2,
-   "Will Sui reach $1.60 before 2027?": 0,
-   "Will Sui reach $3.00 before 2027?": 2
+   "Will Sui reach $1.60 before 2027?": 2,
+   "Will Sui dip to $0.40 before 2027?": 14
   },
   "in_zone2": false,
   "below_stop": false,
@@ -197,7 +197,7 @@
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $95,000 by December 31, 2026?": 1,
+   "Will Bitcoin reach $90,000 by December 31, 2026?": 1,
    "Will Bitcoin reach $120,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -264,7 +264,7 @@
   },
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-11-23"
+  "macd_day": "2026-12-10"
  },
  "ATOM": {
   "seen_news": [],
@@ -1546,7 +1546,7 @@
   "QRL": {
    "seen": true,
    "bad": true,
-   "in_sell": true,
+   "in_sell": false,
    "below": false,
    "hit_t": false
   },
@@ -1593,6 +1593,13 @@
    "hit_t": false
   },
   "RITUAL": {
+   "seen": true,
+   "bad": false,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
+  },
+  "UMA": {
    "seen": true,
    "bad": true,
    "in_sell": false,
@@ -1716,10 +1723,10 @@
   "risk": "MEDIUM",
   "signal": "TRIM",
   "odds": {
-   "Will Hyperliquid reach $100 by December 31, 2026?": 3,
    "Will Hyperliquid reach $200 by December 31, 2026?": 1,
-   "Will Hyperliquid reach $150 by December 31, 2026?": 1,
-   "Will Hyperliquid dip to $30 by December 31, 2026?": 4
+   "Will Hyperliquid reach $100 by December 31, 2026?": 4,
+   "Will Hyperliquid dip to $30 by December 31, 2026?": 3,
+   "Will Hyperliquid reach $150 by December 31, 2026?": 1
   },
   "macd_day": "2026-12-09"
  },
@@ -1735,7 +1742,7 @@
    "Will Zcash reach $2000 by December 31, 2026?": 2,
    "Will Zcash dip to $50 by December 31, 2026?": 1,
    "Will Zcash dip to $100 by December 31, 2026?": 3,
-   "Will Zcash dip to $200 by December 31, 2026?": 4
+   "Will Zcash dip to $200 by December 31, 2026?": 5
   },
   "macd_day": "2026-11-30"
  },
@@ -1756,7 +1763,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-11-26"
  },
  "_disc_seen": {
@@ -1767,12 +1774,12 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1796854476.0252495,
+ "_saved_t": 1796898764.0903091,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",

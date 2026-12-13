@@ -114,13 +114,13 @@
   "signal": "TRIM",
   "odds": {
    "Will Solana reach $300 by December 31, 2026?": 0,
-   "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana reach $160 in December?": 0,
+   "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana reach $220 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-12-10"
+  "macd_day": "2026-12-13"
  },
  "LINK": {
   "seen_news": [],
@@ -131,7 +131,7 @@
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 1,
    "Will Chainlink reach $18 by December 31, 2026?": 1,
-   "Will Chainlink reach $26 by December 31, 2026?": 2,
+   "Will Chainlink reach $26 by December 31, 2026?": 3,
    "Will Chainlink reach $22 by December 31, 2026?": 2
   },
   "in_zone2": false,
@@ -146,11 +146,11 @@
   "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-11-26"
+  "macd_day": "2026-12-13"
  },
  "_discovery_t": 1797072376.2798283,
  "_report_week": "2026-W50",
- "_export_t": 1797021387.0885699,
+ "_export_t": 1797072422.4616036,
  "_tg_offset": 218529302,
  "HBAR": {
   "seen_news": [],
@@ -1788,7 +1788,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797072420.0010192,
+ "_saved_t": 1797129514.9488738,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1799,7 +1799,7 @@
   "signal": "HOLD",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 0,
+ "_wl_cursor": 6,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,

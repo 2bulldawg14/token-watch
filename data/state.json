@@ -96,7 +96,7 @@
  },
  "INJ": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "hit_below": true,
   "hit_above": false,
@@ -113,10 +113,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $200 by December 31, 2026?": 0,
+   "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana dip to $20 by December 31, 2026?": 1
+   "Will Solana reach $220 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -124,33 +124,33 @@
  },
  "LINK": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 1,
    "Will Chainlink reach $18 by December 31, 2026?": 1,
-   "Will Chainlink reach $26 by December 31, 2026?": 3,
+   "Will Chainlink reach $26 by December 31, 2026?": 2,
    "Will Chainlink reach $22 by December 31, 2026?": 2
   },
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-11-24"
+  "macd_day": "2026-12-14"
  },
  "ONDO": {
   "seen_news": [],
   "in_zone": true,
   "rsi_band": "low",
   "risk": "MEDIUM",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-13"
  },
  "_discovery_t": 1797180191.4404075,
- "_report_week": "2026-W50",
- "_export_t": 1797129517.2522984,
+ "_report_week": "2026-W51",
+ "_export_t": 1797180234.943312,
  "_tg_offset": 218529302,
  "HBAR": {
   "seen_news": [],
@@ -300,7 +300,7 @@
   },
   "ONDO": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1795,7 +1795,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797180232.6587658,
+ "_saved_t": 1797231514.7181892,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1806,7 +1806,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 0,
+ "_wl_cursor": 6,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,

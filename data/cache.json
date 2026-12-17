@@ -421,7 +421,7 @@
   }
  },
  "dd:uniswap": {
-  "t": 1797493542.4677908,
+  "t": 1797536382.513439,
   "v": {
    "level": "MEDIUM",
    "points": 2.5,
@@ -438,9 +438,9 @@
    },
    "facts": {
     "name": "Uniswap",
-    "market_cap": 2405810040,
-    "fdv": 3511000723,
-    "volume": 158016778,
+    "market_cap": 2498976869,
+    "fdv": 3647027550,
+    "volume": 178912785,
     "website": [
      "https://uniswap.org/"
     ],
@@ -467,17 +467,17 @@
      "base": "0xc3de830ea07524a0761646a6a4e4be0e114a3c83",
      "binance-smart-chain": "0x06e8bde95be4ce5cb1134bd47ad18a79ffb35822",
      "celo": "0xd7493e84a060292cdca6b67619402f7702336bf4",
-     "world-chain": "0x6fd31f56eb971113bea12c5883dec68337b3b7b5",
      "soneium": "0x8f187aa05619a017077f5308904739877ce9ea21",
      "x-layer": "0x57fb37d035e6ad0e687e0a50dc3f515691deb815",
      "zora-network": "0xe7798f023fc62146e8aa1b36da45fb70855a77ea",
-     "robinhood": "0xf177d86a28b520e3e396e4f3b96cd8e72d7dabd8"
+     "robinhood": "0xf177d86a28b520e3e396e4f3b96cd8e72d7dabd8",
+     "world-chain": "0x6fd31f56eb971113bea12c5883dec68337b3b7b5"
     }
    }
   }
  },
  "dd:bitcoin": {
-  "t": 1797493538.6221402,
+  "t": 1797536379.4629176,
   "v": {
    "level": "LOW",
    "points": 0.0,
@@ -490,9 +490,9 @@
    },
    "facts": {
     "name": "Bitcoin",
-    "market_cap": 909888982607,
-    "fdv": 909888982607,
-    "volume": 33241521466,
+    "market_cap": 924193467839,
+    "fdv": 924193467839,
+    "volume": 30774837721,
     "website": [
      "https://www.bitcoin.org"
     ],
@@ -817,7 +817,7 @@
  "id:zcash": "zcash",
  "id:atom": "cosmos",
  "dd:aerodrome-finance": {
-  "t": 1797493545.5848193,
+  "t": 1797536384.7951217,
   "v": {
    "level": "HIGH",
    "points": 7.5,
@@ -838,9 +838,9 @@
    },
    "facts": {
     "name": "Aerodrome Finance",
-    "market_cap": 57638828,
-    "fdv": 897894476,
-    "volume": 3876550,
+    "market_cap": 60802078,
+    "fdv": 947324918,
+    "volume": 3925799,
     "website": [
      "https://aerodrome.finance/"
     ],
@@ -950,7 +950,7 @@
   }
  },
  "dd:sui": {
-  "t": 1797493527.575565,
+  "t": 1797536369.7104666,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -964,9 +964,9 @@
    },
    "facts": {
     "name": "Sui",
-    "market_cap": 2277113413,
-    "fdv": 5474303270,
-    "volume": 198404019,
+    "market_cap": 2401572296,
+    "fdv": 5773509128,
+    "volume": 217174327,
     "website": [
      "https://sui.io/"
     ],
@@ -988,7 +988,7 @@
   }
  },
  "dd:sei-network": {
-  "t": 1797493530.6150959,
+  "t": 1797536372.1970012,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1001,9 +1001,9 @@
    },
    "facts": {
     "name": "Sei",
-    "market_cap": 200940702,
-    "fdv": 277322093,
-    "volume": 21809910,
+    "market_cap": 206914105,
+    "fdv": 285540399,
+    "volume": 19470511,
     "website": [
      "https://www.sei.io"
     ],
@@ -1151,12 +1151,12 @@
  "tick:zcash": "ZEC",
  "idt:zcash": 1790171746.2165124,
  "dd:canton-network": {
-  "t": 1797493534.7345085,
+  "t": 1797536375.2554147,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
    "flags": [
-    "Top 10 wallets hold 95% (may include exchanges)",
+    "Top 10 wallets hold 93% (may include exchanges)",
     "Team not verified yet - check founders' real names, LinkedIn, past projects",
     "No public code repository",
     "Upgradeable contract (rules can change)"
@@ -1171,9 +1171,9 @@
    },
    "facts": {
     "name": "Canton",
-    "market_cap": 2984223915,
-    "fdv": 2984223915,
-    "volume": 12947801,
+    "market_cap": 3096248825,
+    "fdv": 3096248825,
+    "volume": 13671130,
     "website": [
      "https://www.canton.network/"
     ],

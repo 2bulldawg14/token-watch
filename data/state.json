@@ -150,8 +150,8 @@
  },
  "_discovery_t": 1797452808.5193303,
  "_report_week": "2026-W51",
- "_export_t": 1797493616.3808494,
- "_tg_offset": 218529302,
+ "_export_t": 1797519446.6155996,
+ "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
   "in_zone": false,
@@ -192,12 +192,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
-   "Will Bitcoin dip to $35,000 by December 31, 2026?": 12,
    "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $160,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $160,000 by December 31, 2026?": 0,
+   "Will Bitcoin reach $150,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1835,7 +1835,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797519444.582034,
+ "_saved_t": 1797536386.5182095,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1846,7 +1846,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 6,
+ "_wl_cursor": 12,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,

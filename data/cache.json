@@ -4,7 +4,7 @@
  "id:link": "chainlink",
  "id:ondo": "ondo-finance",
  "dd:injective-protocol": {
-  "t": 1797493597.2635465,
+  "t": 1797519426.6820931,
   "v": {
    "level": "MEDIUM",
    "points": 2.0,
@@ -22,9 +22,9 @@
    },
    "facts": {
     "name": "Injective",
-    "market_cap": 487106651,
-    "fdv": 487106651,
-    "volume": 44268381,
+    "market_cap": 502537900,
+    "fdv": 502537900,
+    "volume": 48284589,
     "website": [
      "https://injective.com"
     ],
@@ -52,7 +52,7 @@
   }
  },
  "dd:solana": {
-  "t": 1797493600.4309378,
+  "t": 1797519429.8046005,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -66,9 +66,9 @@
    },
    "facts": {
     "name": "Solana",
-    "market_cap": 33433271826,
-    "fdv": 35890674412,
-    "volume": 2136970535,
+    "market_cap": 34243796160,
+    "fdv": 36760858026,
+    "volume": 2319327117,
     "website": [
      "https://solana.com/"
     ],
@@ -88,7 +88,7 @@
   }
  },
  "dd:chainlink": {
-  "t": 1797493603.3513272,
+  "t": 1797519432.778513,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -106,9 +106,9 @@
    },
    "facts": {
     "name": "Chainlink",
-    "market_cap": 5681393886,
-    "fdv": 7408742394,
-    "volume": 196337237,
+    "market_cap": 5816871159,
+    "fdv": 7585409641,
+    "volume": 213808260,
     "website": [
      "https://chain.link/"
     ],
@@ -197,7 +197,6 @@
      "binance-smart-chain": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
      "arbitrum-one": "0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
      "blast": "0x93202ec683288a9ea75bb829c6bacfb2bfea9013",
-     "world-chain": "0x915b648e994d5f31059b38223b9fbe98ae185473",
      "starknet": "0x060f47b96b525c1014fed595e87e98edc3ce0731627a0670e1804ee1a3ca0ee9",
      "optimistic-ethereum": "0x350a791bfc2c21f9ed5d10980dad2e2638ffa7f6",
      "avalanche": "0x5947bb275c521040051d82396192181b413227a3",
@@ -212,13 +211,14 @@
      "robinhood": "0x492641f648a4986844848e0befe66d14817bce34",
      "adi-chain": "0x76a443768a5e3b8d1aed0105fc250877841deb40",
      "linea": "0xa18152629128738a5c081eb226335fed4b9c95e9",
-     "zksync": "0x52869bae3e091e36b0915941577f2d47d8d8b534"
+     "zksync": "0x52869bae3e091e36b0915941577f2d47d8d8b534",
+     "world-chain": "0x915b648e994d5f31059b38223b9fbe98ae185473"
     }
    }
   }
  },
  "dd:ondo-finance": {
-  "t": 1797493606.0427759,
+  "t": 1797519436.4398909,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
@@ -237,9 +237,9 @@
    },
    "facts": {
     "name": "Ondo",
-    "market_cap": 1012403672,
-    "fdv": 2079143409,
-    "volume": 58234548,
+    "market_cap": 1029640633,
+    "fdv": 2114542445,
+    "volume": 57789477,
     "website": [
      "https://ondo.foundation/"
     ],
@@ -766,7 +766,7 @@
  },
  "id:hbar": "hedera-hashgraph",
  "dd:hedera-hashgraph": {
-  "t": 1797493610.835361,
+  "t": 1797519441.9157937,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -780,9 +780,9 @@
    },
    "facts": {
     "name": "Hedera",
-    "market_cap": 2009374124,
-    "fdv": 2265394995,
-    "volume": 39612858,
+    "market_cap": 2095319155,
+    "fdv": 2362290560,
+    "volume": 45773495,
     "website": [
      "https://www.hedera.com/"
     ],
@@ -1283,7 +1283,7 @@
  "id:shib": "shiba-inu",
  "idt:shib": 1790172691.1545615,
  "dd:shiba-inu": {
-  "t": 1797493608.3589387,
+  "t": 1797519439.0210447,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1300,9 +1300,9 @@
    },
    "facts": {
     "name": "Shiba Inu",
-    "market_cap": 1858917656,
-    "fdv": 1859730803,
-    "volume": 38409838,
+    "market_cap": 1899609518,
+    "fdv": 1900440465,
+    "volume": 40265074,
     "website": [
      "https://shibatoken.com/"
     ],

@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $200 by December 31, 2026?": 0,
-   "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana dip to $20 by December 31, 2026?": 1
+   "Will Solana dip to $20 by December 31, 2026?": 1,
+   "Will Solana reach $600 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -129,10 +129,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Chainlink reach $20 by December 31, 2026?": 1,
-   "Will Chainlink reach $22 by December 31, 2026?": 0,
    "Will Chainlink reach $18 by December 31, 2026?": 0,
-   "Will Chainlink reach $26 by December 31, 2026?": 1
+   "Will Chainlink reach $20 by December 31, 2026?": 2,
+   "Will Chainlink reach $22 by December 31, 2026?": 0,
+   "Will Chainlink reach $26 by December 31, 2026?": 2
   },
   "in_zone2": false,
   "below_stop": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1797608483.057849,
  "_report_week": "2026-W51",
- "_export_t": 1797608532.9278097,
+ "_export_t": 1797624436.2584288,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -170,7 +170,6 @@
   "signal": "TRIM",
   "odds": {
    "Will Sui reach $3.00 before 2027?": 1,
-   "Will Sui reach $2.50 before 2027?": 1,
    "Will Sui reach $2.00 before 2027?": 1
   },
   "in_zone2": false,
@@ -182,7 +181,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-08"
@@ -195,8 +194,8 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $90,000 by December 31, 2026?": 0,
+   "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $160,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -208,12 +207,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
-   "Will Ethereum reach $10,000 by December 31, 2026?": 0,
-   "Will Ethereum reach $7,500 by December 31, 2026?": 0,
-   "Will Ethereum reach $6,000 by December 31, 2026?": 0,
-   "Will Ethereum reach $3,500 by December 31, 2026?": 0
+   "Will Ethereum dip to $900 in December?": 2,
+   "Will Ethereum reach $2,200 in December?": 2,
+   "Will Ethereum dip to $700 in December?": 2,
+   "Will Ethereum reach $2,300 in December?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -258,8 +257,8 @@
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
    "Will XRP reach $6.00 by December 31, 2026?": 0,
-   "Will XRP reach $4.00 by December 31, 2026?": 1,
-   "Will XRP reach $4.20 by December 31, 2026?": 0
+   "Will XRP reach $5.00 by December 31, 2026?": 0,
+   "Will XRP reach $4.00 by December 31, 2026?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1849,7 +1848,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797624433.871679,
+ "_saved_t": 1797637592.5010552,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2711,7 +2710,7 @@
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
-  "macd_day": "2026-12-09"
+  "macd_day": "2026-12-18"
  },
  "FIGR": {
   "seen_news": [

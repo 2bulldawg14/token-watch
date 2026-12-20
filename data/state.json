@@ -130,9 +130,9 @@
   "signal": "TRIM",
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 1,
-   "Will Chainlink reach $26 by December 31, 2026?": 1,
+   "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $22 by December 31, 2026?": 0,
-   "Will Chainlink reach $18 by December 31, 2026?": 0
+   "Will Chainlink reach $26 by December 31, 2026?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -140,17 +140,17 @@
  },
  "ONDO": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-16"
  },
  "_discovery_t": 1797718938.8012204,
  "_report_week": "2026-W51",
- "_export_t": 1797750381.8526495,
+ "_export_t": 1797773643.7359393,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -1892,7 +1892,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797773641.5109055,
+ "_saved_t": 1797789361.9434474,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1903,7 +1903,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 0,
+ "_wl_cursor": 6,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,

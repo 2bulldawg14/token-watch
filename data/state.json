@@ -180,7 +180,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-08"
@@ -190,7 +190,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $90,000 by December 31, 2026?": 0,
@@ -255,8 +255,8 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
-   "Will XRP reach $6.00 by December 31, 2026?": 0,
    "Will XRP reach $5.00 by December 31, 2026?": 0,
+   "Will XRP reach $6.00 by December 31, 2026?": 0,
    "Will XRP reach $4.20 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -569,7 +569,7 @@
   },
   "QNT": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1827,7 +1827,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-18"
  },
  "HYPE": {
@@ -1857,7 +1857,8 @@
   "odds": {
    "Will Zcash reach $2000 by December 31, 2026?": 1,
    "Will Zcash dip to $50 by December 31, 2026?": 0,
-   "Will Zcash dip to $100 by December 31, 2026?": 0
+   "Will Zcash dip to $100 by December 31, 2026?": 0,
+   "Will Zcash dip to $200 by December 31, 2026?": 2
   },
   "macd_day": "2026-12-19"
  },
@@ -1889,7 +1890,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1797729996.4825344,
+ "_saved_t": 1797750379.8612163,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1897,7 +1898,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
  "_wl_cursor": 0,
@@ -2855,7 +2856,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-22"
  }
 }

@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
-   "Will Solana reach $300 by December 31, 2026?": 0,
+   "Will Solana dip to $40 by December 31, 2026?": 2,
    "Will Solana reach $200 by December 31, 2026?": 0,
-   "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana dip to $40 by December 31, 2026?": 2
+   "Will Solana reach $300 by December 31, 2026?": 0,
+   "Will Solana reach $220 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -129,9 +129,9 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $20 by December 31, 2026?": 1,
    "Will Chainlink reach $22 by December 31, 2026?": 0,
+   "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 1
   },
   "in_zone2": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798116519.661545,
  "_report_week": "2026-W52",
- "_export_t": 1798116571.7525992,
+ "_export_t": 1798140486.4743037,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -196,7 +196,7 @@
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin dip to $25,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $160,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $130,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $90,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -256,8 +256,8 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
+   "Will XRP reach $4.00 by December 31, 2026?": 0,
    "Will XRP reach $6.00 by December 31, 2026?": 0,
-   "Will XRP reach $5.00 by December 31, 2026?": 0,
    "Will XRP reach $3.00 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -269,7 +269,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -1861,7 +1861,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $12.50 by December 31, 2026?": 0,
@@ -1919,7 +1919,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-08"
  },
  "LTC": {
@@ -1940,7 +1940,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798140483.988263,
+ "_saved_t": 1798156035.5210514,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2923,7 +2923,7 @@
   "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-11-22"
  }
 }

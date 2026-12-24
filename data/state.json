@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana reach $220 by December 31, 2026?": 0
+   "Will Solana dip to $40 by December 31, 2026?": 2
   },
   "in_zone2": false,
   "below_stop": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798116519.661545,
  "_report_week": "2026-W52",
- "_export_t": 1798090275.9314628,
+ "_export_t": 1798116571.7525992,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -170,7 +170,7 @@
   "signal": "TRIM",
   "odds": {
    "Will Sui reach $2.00 before 2027?": 1,
-   "Will Sui dip to $0.40 before 2027?": 5
+   "Will Sui dip to $0.40 before 2027?": 4
   },
   "in_zone2": false,
   "below_stop": false,
@@ -194,9 +194,9 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
-   "Will Bitcoin dip to $25,000 by December 31, 2026?": 1,
+   "Will Bitcoin dip to $25,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $160,000 by December 31, 2026?": 0,
-   "Will Bitcoin dip to $35,000 by December 31, 2026?": 2
+   "Will Bitcoin reach $130,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1890,9 +1890,9 @@
   "signal": "HOLD",
   "odds": {
    "Will Hyperliquid dip to $12 by December 31, 2026?": 0,
-   "Will Hyperliquid reach $100 by December 31, 2026?": 1,
    "Will Hyperliquid dip to $16 by December 31, 2026?": 0,
-   "Will Hyperliquid dip to $30 by December 31, 2026?": 1
+   "Will Hyperliquid reach $100 by December 31, 2026?": 1,
+   "Will Hyperliquid dip to $20 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-09"
  },
@@ -1919,7 +1919,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-12-08"
  },
  "LTC": {
@@ -1940,7 +1940,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798116568.7129495,
+ "_saved_t": 1798140483.988263,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1948,7 +1948,7 @@
   "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
  "_wl_cursor": 0,
@@ -1959,26 +1959,6 @@
  },
  "SPCX": {
   "seen_news": [
-   "143490943",
-   "143490771",
-   "143533596",
-   "143533667",
-   "143533722",
-   "143534549",
-   "143533752",
-   "143533665",
-   "143534544",
-   "143531990",
-   "143531623",
-   "143530148",
-   "143533641",
-   "143534551",
-   "143534546",
-   "143531471",
-   "143531992",
-   "143531993",
-   "143527296",
-   "143525525",
    "143532823",
    "143536340",
    "143588315",
@@ -2258,7 +2238,27 @@
    "144850670",
    "144849248",
    "144849466",
-   "144849467"
+   "144849467",
+   "144865849",
+   "144865850",
+   "144865851",
+   "144865852",
+   "144865853",
+   "144865854",
+   "144865670",
+   "144865501",
+   "144865626",
+   "144865576",
+   "144865502",
+   "144865863",
+   "144865573",
+   "144865574",
+   "144865860",
+   "144865530",
+   "144864823",
+   "144864483",
+   "144864454",
+   "144864486"
   ],
   "_ins": "|",
   "in_zone2": false,
@@ -2390,7 +2390,8 @@
    "144745472",
    "144737920",
    "144735592",
-   "140060939"
+   "140060939",
+   "144855969"
   ],
   "_ins": "|Enguent Jean-Pierre",
   "in_zone2": false,
@@ -2403,19 +2404,6 @@
  },
  "RKLB": {
   "seen_news": [
-   "143399016",
-   "143395936",
-   "143395156",
-   "143393790",
-   "143381399",
-   "143375742",
-   "143376472",
-   "143374604",
-   "143364995",
-   "143362228",
-   "143361398",
-   "143355335",
-   "143349622",
    "143348710",
    "143362830",
    "143344635",
@@ -2702,7 +2690,20 @@
    "144821639",
    "144821662",
    "144819437",
-   "144818671"
+   "144818671",
+   "144865670",
+   "144864851",
+   "144865358",
+   "144863368",
+   "144862074",
+   "144858908",
+   "144861429",
+   "144853361",
+   "144852742",
+   "144851676",
+   "144851690",
+   "144851444",
+   "144851677"
   ],
   "_ins": "dump|Armagno Nina,Clevenger Marvin Bradford,Kampani Arjun,Klein Frank,Ricupati Agostino,Spice Adam C.",
   "in_zone2": false,
@@ -2909,20 +2910,20 @@
   "_ins": "|Kgil Minchung,Stevens David Todd",
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
-  "macd_day": "2026-12-18"
+  "macd_day": "2026-12-24"
  },
  "NINJACAT": {
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-22"
  }
 }

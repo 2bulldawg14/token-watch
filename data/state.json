@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798054285.2677035,
  "_report_week": "2026-W52",
- "_export_t": 1798054344.2609813,
+ "_export_t": 1798069924.5410106,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -194,8 +194,8 @@
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $160,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $500,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $150,000 by December 31, 2026?": 0
+   "Will Bitcoin dip to $35,000 by December 31, 2026?": 2,
+   "Will Bitcoin reach $500,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -268,7 +268,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -1840,7 +1840,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "HOLD",
@@ -1853,7 +1853,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $12.50 by December 31, 2026?": 0,
@@ -1866,7 +1866,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
@@ -1876,7 +1876,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "HOLD",
@@ -1921,7 +1921,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-11"
  },
  "_disc_seen": {
@@ -1932,7 +1932,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798069922.0736794,
+ "_saved_t": 1798090273.7050257,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2806,8 +2806,8 @@
   "below_stop": false,
   "in_zone": false,
   "rsi_band": "mid",
-  "risk": "LOW",
-  "signal": "TRIM",
+  "risk": "MEDIUM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-12-19"
  },
  "FIGR": {

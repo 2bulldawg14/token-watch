@@ -127,7 +127,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Chainlink reach $22 by December 31, 2026?": 0,
    "Will Chainlink reach $18 by December 31, 2026?": 0,
@@ -148,9 +148,9 @@
   "below_stop": false,
   "macd_day": "2026-12-21"
  },
- "_discovery_t": 1798201510.8999846,
+ "_discovery_t": 1798255336.574984,
  "_report_week": "2026-W52",
- "_export_t": 1798225199.843419,
+ "_export_t": 1798241133.4113786,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -170,8 +170,8 @@
   "signal": "TRIM",
   "odds": {
    "Will Sui reach $3.00 before 2027?": 0,
-   "Will Sui reach $1.40 before 2027?": 1,
    "Will Sui reach $2.00 before 2027?": 1,
+   "Will Sui reach $1.40 before 2027?": 1,
    "Will Sui dip to $0.40 before 2027?": 5
   },
   "in_zone2": false,
@@ -197,8 +197,8 @@
   "odds": {
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin dip to $35,000 by December 31, 2026?": 1,
-   "Will Bitcoin reach $90,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $130,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $130,000 by December 31, 2026?": 0,
+   "Will Bitcoin reach $90,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1773,6 +1773,13 @@
    "in_sell": false,
    "below": false,
    "hit_t": false
+  },
+  "MOVE": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1942,7 +1949,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798241130.8453975,
+ "_saved_t": 1798255382.0915508,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,

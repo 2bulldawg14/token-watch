@@ -421,7 +421,7 @@
   }
  },
  "dd:uniswap": {
-  "t": 1798255301.5404031,
+  "t": 1798303169.7077003,
   "v": {
    "level": "MEDIUM",
    "points": 2.5,
@@ -438,9 +438,9 @@
    },
    "facts": {
     "name": "Uniswap",
-    "market_cap": 2679616303,
-    "fdv": 3911386602,
-    "volume": 178382873,
+    "market_cap": 2696371741,
+    "fdv": 3935889250,
+    "volume": 124387314,
     "website": [
      "https://uniswap.org/"
     ],
@@ -477,7 +477,7 @@
   }
  },
  "dd:bitcoin": {
-  "t": 1798255299.0870426,
+  "t": 1798303166.7117913,
   "v": {
    "level": "LOW",
    "points": 0.0,
@@ -490,9 +490,9 @@
    },
    "facts": {
     "name": "Bitcoin",
-    "market_cap": 994894815501,
-    "fdv": 994894815501,
-    "volume": 26983098077,
+    "market_cap": 992183165395,
+    "fdv": 992183165395,
+    "volume": 17786934102,
     "website": [
      "https://www.bitcoin.org"
     ],
@@ -817,7 +817,7 @@
  "id:zcash": "zcash",
  "id:atom": "cosmos",
  "dd:aerodrome-finance": {
-  "t": 1798255304.1015944,
+  "t": 1798303173.459831,
   "v": {
    "level": "HIGH",
    "points": 7.5,
@@ -838,9 +838,9 @@
    },
    "facts": {
     "name": "Aerodrome Finance",
-    "market_cap": 73068516,
-    "fdv": 1123587972,
-    "volume": 4735180,
+    "market_cap": 71926067,
+    "fdv": 1106122810,
+    "volume": 2759237,
     "website": [
      "https://aerodrome.finance/"
     ],
@@ -950,7 +950,7 @@
   }
  },
  "dd:sui": {
-  "t": 1798255292.5723236,
+  "t": 1798303156.0711808,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -964,9 +964,9 @@
    },
    "facts": {
     "name": "Sui",
-    "market_cap": 2419404762,
-    "fdv": 5816379335,
-    "volume": 182771727,
+    "market_cap": 2362437233,
+    "fdv": 5679426328,
+    "volume": 147305988,
     "website": [
      "https://sui.io/"
     ],
@@ -988,7 +988,7 @@
   }
  },
  "dd:sei-network": {
-  "t": 1798255294.8046262,
+  "t": 1798303159.32941,
   "v": {
    "level": "LOW",
    "points": 1.0,
@@ -1001,9 +1001,9 @@
    },
    "facts": {
     "name": "Sei",
-    "market_cap": 206893242,
-    "fdv": 284718680,
-    "volume": 15892273,
+    "market_cap": 204610936,
+    "fdv": 281594136,
+    "volume": 13082174,
     "website": [
      "https://www.sei.io"
     ],
@@ -1151,12 +1151,12 @@
  "tick:zcash": "ZEC",
  "idt:zcash": 1790171746.2165124,
  "dd:canton-network": {
-  "t": 1798255297.3173618,
+  "t": 1798303162.5868325,
   "v": {
    "level": "MEDIUM",
    "points": 4.5,
    "flags": [
-    "Top 10 wallets hold 77% (may include exchanges)",
+    "Top 10 wallets hold 72% (may include exchanges)",
     "Team not verified yet - check founders' real names, LinkedIn, past projects",
     "No public code repository",
     "Upgradeable contract (rules can change)"
@@ -1171,9 +1171,9 @@
    },
    "facts": {
     "name": "Canton",
-    "market_cap": 3595846929,
-    "fdv": 3595846929,
-    "volume": 20600649,
+    "market_cap": 3595226346,
+    "fdv": 3595226346,
+    "volume": 17982403,
     "website": [
      "https://www.canton.network/"
     ],

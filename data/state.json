@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Solana Up or Down - December 26, 3:15PM-3:30PM ET": 100,
    "Will Solana reach $200 by December 31, 2026?": 0,
-   "Will Solana reach $300 by December 31, 2026?": 0
+   "Will Solana reach $300 by December 31, 2026?": 0,
+   "Will Solana dip to $40 by December 31, 2026?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -127,11 +127,11 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 1,
-   "Will Chainlink reach $26 by December 31, 2026?": 0,
    "Will Chainlink reach $22 by December 31, 2026?": 0,
+   "Will Chainlink reach $26 by December 31, 2026?": 0,
    "Will Chainlink reach $18 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -169,10 +169,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
+   "Will Sui reach $2.50 before 2027?": 1,
    "Will Sui reach $3.00 before 2027?": 0,
    "Will Sui reach $2.00 before 2027?": 1,
-   "Will Sui reach $1.40 before 2027?": 1,
-   "Will Sui dip to $0.40 before 2027?": 5
+   "Will Sui reach $1.40 before 2027?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -232,10 +232,10 @@
  },
  "TAO": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-13"
@@ -245,7 +245,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -260,7 +260,7 @@
    "Will XRP reach $8.00 by December 31, 2026?": 0,
    "Will XRP reach $4.00 by December 31, 2026?": 0,
    "Will XRP reach $3.00 by December 31, 2026?": 0,
-   "Will XRP reach $3.20 by December 31, 2026?": 0
+   "Will XRP reach $2.60 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1877,7 +1877,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $12.50 by December 31, 2026?": 0,
@@ -1956,7 +1956,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798317085.286627,
+ "_saved_t": 1798329761.1222448,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,

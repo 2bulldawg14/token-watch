@@ -114,8 +114,8 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
-   "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana reach $300 by December 31, 2026?": 0,
+   "Will Solana reach $200 by December 31, 2026?": 0,
    "Will Solana dip to $40 by December 31, 2026?": 1
   },
   "in_zone2": false,
@@ -140,7 +140,7 @@
  },
  "ONDO": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "low",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798317041.2764597,
  "_report_week": "2026-W52",
- "_export_t": 1798303178.038806,
+ "_export_t": 1798329763.367447,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -232,7 +232,7 @@
  },
  "TAO": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
@@ -245,7 +245,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -1877,7 +1877,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $12.50 by December 31, 2026?": 0,
@@ -1893,7 +1893,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-12-18"
  },
  "HYPE": {
@@ -1935,7 +1935,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-08"
  },
  "LTC": {
@@ -1956,7 +1956,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798329761.1222448,
+ "_saved_t": 1798351318.3459675,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,

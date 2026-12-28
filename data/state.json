@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
    "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $200 by December 31, 2026?": 0,
-   "Will Solana dip to $40 by December 31, 2026?": 1
+   "Will Solana reach $220 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -130,9 +130,9 @@
   "signal": "TRIM",
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 0,
-   "Will Chainlink reach $22 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 0,
-   "Will Chainlink reach $18 by December 31, 2026?": 0
+   "Will Chainlink reach $18 by December 31, 2026?": 0,
+   "Will Chainlink reach $22 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798453392.1097476,
  "_report_week": "2026-W53",
- "_export_t": 1798411173.0138211,
+ "_export_t": 1798453437.653093,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -169,10 +169,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Sui reach $2.00 before 2027?": 1,
    "Will Sui reach $3.00 before 2027?": 0,
-   "Will Sui reach $1.40 before 2027?": 1,
-   "Will Sui reach $2.50 before 2027?": 1
+   "Will Sui reach $2.00 before 2027?": 1,
+   "Will Sui reach $2.50 before 2027?": 0,
+   "Will Sui dip to $0.40 before 2027?": 3
   },
   "in_zone2": false,
   "below_stop": false,
@@ -198,7 +198,7 @@
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin dip to $35,000 by December 31, 2026?": 1,
    "Will Bitcoin reach $120,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $150,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $110,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -209,12 +209,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Ethereum reach $10,000 by December 31, 2026?": 0,
    "Will Ethereum reach $7,500 by December 31, 2026?": 0,
-   "Will Ethereum dip to $1,000 by December 31, 2026?": 1,
-   "Will Ethereum reach $6,000 by December 31, 2026?": 0
+   "Will Ethereum reach $5,000 by December 31, 2026?": 0,
+   "Will Ethereum reach $4,500 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -258,9 +258,9 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
-   "Will XRP reach $4.00 by December 31, 2026?": 0,
-   "Will XRP reach $3.00 by December 31, 2026?": 0,
-   "Will XRP reach $2.60 by December 31, 2026?": 0
+   "Will XRP reach $6.00 by December 31, 2026?": 0,
+   "Will XRP reach $5.00 by December 31, 2026?": 0,
+   "Will XRP reach $3.00 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -1907,15 +1907,15 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "HOLD",
   "odds": {
    "Will Hyperliquid dip to $12 by December 31, 2026?": 0,
-   "Will Hyperliquid dip to $50 by December 31, 2026?": 0,
-   "Will Hyperliquid dip to $16 by December 31, 2026?": 0,
-   "Will Hyperliquid reach $100 by December 31, 2026?": 1
+   "Will Hyperliquid dip to $50 by December 31, 2026?": 1,
+   "Will Hyperliquid reach $100 by December 31, 2026?": 1,
+   "Will Hyperliquid dip to $16 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-09"
  },
@@ -1923,15 +1923,15 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
    "Will Zcash reach $2000 by December 31, 2026?": 0,
-   "Will Zcash dip to $100 by December 31, 2026?": 0,
    "Will Zcash dip to $50 by December 31, 2026?": 0,
-   "Will Zcash dip to $400 by December 31, 2026?": 1
+   "Will Zcash dip to $100 by December 31, 2026?": 0,
+   "Will Zcash dip to $400 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-22"
  },
@@ -1963,7 +1963,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798453434.5957012,
+ "_saved_t": 1798492195.3001962,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,

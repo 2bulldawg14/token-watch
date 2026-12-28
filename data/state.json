@@ -101,7 +101,7 @@
   "hit_below": true,
   "hit_above": false,
   "risk": "MEDIUM",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -116,7 +116,7 @@
    "Will Solana reach $600 by December 31, 2026?": 0,
    "Will Solana reach $300 by December 31, 2026?": 0,
    "Will Solana reach $200 by December 31, 2026?": 0,
-   "Will Solana reach $220 by December 31, 2026?": 0
+   "Will Solana dip to $40 by December 31, 2026?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -129,7 +129,7 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Chainlink reach $20 by December 31, 2026?": 1,
+   "Will Chainlink reach $20 by December 31, 2026?": 0,
    "Will Chainlink reach $22 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 0,
    "Will Chainlink reach $18 by December 31, 2026?": 0
@@ -148,7 +148,7 @@
   "below_stop": false,
   "macd_day": "2026-12-21"
  },
- "_discovery_t": 1798317041.2764597,
+ "_discovery_t": 1798453392.1097476,
  "_report_week": "2026-W53",
  "_export_t": 1798411173.0138211,
  "_tg_offset": 218529305,
@@ -169,8 +169,8 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Sui reach $3.00 before 2027?": 0,
    "Will Sui reach $2.00 before 2027?": 1,
+   "Will Sui reach $3.00 before 2027?": 0,
    "Will Sui reach $1.40 before 2027?": 1,
    "Will Sui reach $2.50 before 2027?": 1
   },
@@ -198,7 +198,7 @@
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin dip to $35,000 by December 31, 2026?": 1,
    "Will Bitcoin reach $120,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $130,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $150,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -232,20 +232,20 @@
  },
  "TAO": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-13"
  },
  "RENDER": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-17"
@@ -268,7 +268,7 @@
  },
  "ATOM": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -279,7 +279,7 @@
  "_sellst": {
   "INJ": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -413,7 +413,7 @@
   },
   "CC": {
    "seen": true,
-   "bad": true,
+   "bad": false,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -677,7 +677,7 @@
   },
   "ETHFI": {
    "seen": true,
-   "bad": true,
+   "bad": false,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1787,6 +1787,13 @@
    "in_sell": false,
    "below": false,
    "hit_t": false
+  },
+  "PYTH": {
+   "seen": true,
+   "bad": false,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1867,7 +1874,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "HOLD",
   "macd_day": "2026-12-05"
  },
  "UNI": {
@@ -1893,20 +1900,20 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-12-18"
  },
  "HYPE": {
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "HOLD",
   "odds": {
-   "Will Hyperliquid dip to $50 by December 31, 2026?": 1,
    "Will Hyperliquid dip to $12 by December 31, 2026?": 0,
+   "Will Hyperliquid dip to $50 by December 31, 2026?": 0,
    "Will Hyperliquid dip to $16 by December 31, 2026?": 0,
    "Will Hyperliquid reach $100 by December 31, 2026?": 1
   },
@@ -1956,7 +1963,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798425276.4019897,
+ "_saved_t": 1798453434.5957012,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1964,10 +1971,10 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 10,
+ "_wl_cursor": 0,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,
@@ -2736,8 +2743,8 @@
   "below_stop": false,
   "in_zone": false,
   "rsi_band": "mid",
-  "risk": "HIGH",
-  "signal": "AVOID (SCAM RISK)",
+  "risk": "MEDIUM",
+  "signal": "TRIM",
   "macd_day": "2026-12-07"
  },
  "XRPN": {
@@ -2936,10 +2943,10 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "macd_day": "2026-11-22"
  }
 }

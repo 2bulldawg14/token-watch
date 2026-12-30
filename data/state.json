@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
    "Will Solana dip to $20 by December 31, 2026?": 0,
    "Will Solana reach $300 by December 31, 2026?": 0,
-   "Will Solana dip to $30 by December 31, 2026?": 0
+   "Will Solana reach $200 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798575097.01781,
  "_report_week": "2026-W53",
- "_export_t": 1798575140.6077514,
+ "_export_t": 1798593861.361009,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -1984,7 +1984,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798593859.1351528,
+ "_saved_t": 1798619894.8959196,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -1995,7 +1995,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 0,
+ "_wl_cursor": 6,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,

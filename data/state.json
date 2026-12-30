@@ -111,7 +111,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
    "Will Solana dip to $20 by December 31, 2026?": 0,
@@ -127,7 +127,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Chainlink reach $20 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 0,
@@ -148,9 +148,9 @@
   "below_stop": false,
   "macd_day": "2026-12-30"
  },
- "_discovery_t": 1798575097.01781,
+ "_discovery_t": 1798669765.184469,
  "_report_week": "2026-W53",
- "_export_t": 1798619897.1656132,
+ "_export_t": 1798648478.6669471,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -172,7 +172,7 @@
    "Will Sui reach $2.00 before 2027?": 1,
    "Will Sui reach $2.50 before 2027?": 1,
    "Will Sui reach $3.00 before 2027?": 0,
-   "Will Sui dip to $0.20 before 2027?": 1
+   "Will Sui reach $1.60 before 2027?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -259,8 +259,8 @@
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
    "Will XRP reach $4.00 by December 31, 2026?": 0,
-   "Will XRP reach $3.00 by December 31, 2026?": 0,
-   "Will XRP reach $6.00 by December 31, 2026?": 0
+   "Will XRP reach $6.00 by December 31, 2026?": 0,
+   "Will XRP reach $5.00 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -558,7 +558,7 @@
   },
   "PONS": {
    "seen": true,
-   "bad": true,
+   "bad": false,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1475,7 +1475,7 @@
   },
   "ICNT": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1622,7 +1622,7 @@
   },
   "CKB": {
    "seen": true,
-   "bad": true,
+   "bad": false,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1815,6 +1815,20 @@
    "in_sell": false,
    "below": false,
    "hit_t": false
+  },
+  "ENJ": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
+  },
+  "VET": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1928,7 +1942,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -1984,7 +1998,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798648475.5513227,
+ "_saved_t": 1798669815.5048418,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2765,7 +2779,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -2865,7 +2879,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-19"
  },
  "FIGR": {

@@ -111,7 +111,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Solana reach $600 by December 31, 2026?": 0,
    "Will Solana dip to $20 by December 31, 2026?": 0,
@@ -132,7 +132,7 @@
    "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $20 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 0,
-   "Will Chainlink reach $22 by December 31, 2026?": 0
+   "Will Chainlink reach $20 in December?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -150,7 +150,7 @@
  },
  "_discovery_t": 1798669765.184469,
  "_report_week": "2026-W53",
- "_export_t": 1798686292.1075363,
+ "_export_t": 1798715802.8079138,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -169,10 +169,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Sui reach $2.00 before 2027?": 1,
    "Will Sui reach $3.00 before 2027?": 0,
-   "Will Sui reach $2.50 before 2027?": 1,
-   "Will Sui reach $1.40 before 2027?": 1
+   "Will Sui reach $2.00 before 2027?": 1,
+   "Will Sui reach $1.40 before 2027?": 1,
+   "Will Sui reach $2.50 before 2027?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -198,7 +198,7 @@
    "Will Bitcoin reach $1,000,000 by December 31, 2026?": 0,
    "Will Bitcoin dip to $35,000 by December 31, 2026?": 0,
    "Will Bitcoin reach $110,000 by December 31, 2026?": 0,
-   "Will Bitcoin reach $90,000 by December 31, 2026?": 0
+   "Will Bitcoin reach $100,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -206,15 +206,15 @@
  },
  "ETH": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
    "Will Ethereum reach $10,000 by December 31, 2026?": 0,
    "Will Ethereum reach $7,500 by December 31, 2026?": 0,
-   "Will Ethereum dip to $1,000 by December 31, 2026?": 0,
-   "Will Ethereum reach $6,000 by December 31, 2026?": 0
+   "Will Ethereum reach $6,000 by December 31, 2026?": 0,
+   "Will Ethereum reach $4,000 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -222,7 +222,7 @@
  },
  "AERO": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "HIGH",
   "signal": "AVOID (SCAM RISK)",
@@ -235,7 +235,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2026-12-13"
@@ -255,12 +255,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
-   "Will XRP reach $4.00 by December 31, 2026?": 0,
    "Will XRP reach $6.00 by December 31, 2026?": 0,
-   "Will XRP reach $3.00 by December 31, 2026?": 0
+   "Will XRP reach $4.00 by December 31, 2026?": 0,
+   "Will XRP reach $5.00 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -441,7 +441,7 @@
   },
   "ZEC": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1921,8 +1921,8 @@
   "risk": "MEDIUM",
   "signal": "TRIM",
   "odds": {
-   "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $12.50 by December 31, 2026?": 0,
+   "Will UNI reach $15.50 by December 31, 2026?": 0,
    "Will UNI reach $14.00 by December 31, 2026?": 0,
    "Will UNI reach $11.00 by December 31, 2026?": 0
   },
@@ -1948,9 +1948,9 @@
   "signal": "TRIM",
   "odds": {
    "Will Hyperliquid dip to $20 by December 31, 2026?": 0,
-   "Will Hyperliquid dip to $50 by December 31, 2026?": 1,
-   "Will Hyperliquid dip to $16 by December 31, 2026?": 0,
-   "Will Hyperliquid reach $100 by December 31, 2026?": 0
+   "Will Hyperliquid dip to $50 by December 31, 2026?": 0,
+   "Will Hyperliquid reach $100 by December 31, 2026?": 0,
+   "Will Hyperliquid dip to $16 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-09"
  },
@@ -1961,12 +1961,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "odds": {
    "Will Zcash reach $2000 by December 31, 2026?": 0,
    "Will Zcash dip to $100 by December 31, 2026?": 0,
    "Will Zcash dip to $50 by December 31, 2026?": 0,
-   "Will Zcash dip to $200 by December 31, 2026?": 0
+   "Will Zcash dip to $400 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-22"
  },
@@ -1977,7 +1977,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-08"
  },
  "LTC": {
@@ -1998,7 +1998,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798715800.6828485,
+ "_saved_t": 1798743281.4403586,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2009,7 +2009,7 @@
   "signal": "TRIM",
   "macd_day": "2026-11-30"
  },
- "_wl_cursor": 6,
+ "_wl_cursor": 0,
  "_err_alert": {
   "dashboard self-check|live prices": 1790633642.7575617,
   "live prices": 1793486849.2816772,
@@ -2017,26 +2017,6 @@
  },
  "SPCX": {
   "seen_news": [
-   "143684867",
-   "143685547",
-   "143772359",
-   "143772360",
-   "143772025",
-   "143772050",
-   "143772366",
-   "143772363",
-   "143772358",
-   "143772364",
-   "143772365",
-   "143771215",
-   "143770772",
-   "143770863",
-   "143771214",
-   "143769348",
-   "143771217",
-   "143771218",
-   "143770694",
-   "143770716",
    "143770770",
    "143769298",
    "143849404",
@@ -2316,7 +2296,27 @@
    "144954888",
    "144954981",
    "144955091",
-   "144955358"
+   "144955358",
+   "144972014",
+   "144971869",
+   "144971762",
+   "144971758",
+   "144971723",
+   "144971741",
+   "144971777",
+   "144971725",
+   "144971059",
+   "144970693",
+   "144971050",
+   "144971057",
+   "144971062",
+   "144972016",
+   "144970719",
+   "144970677",
+   "144970771",
+   "144971053",
+   "144970710",
+   "144971055"
   ],
   "_ins": "|Shotwell Gwynne",
   "in_zone2": false,
@@ -2457,7 +2457,7 @@
   "_ins": "|Enguent Jean-Pierre",
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
@@ -2465,22 +2465,6 @@
  },
  "RKLB": {
   "seen_news": [
-   "143496461",
-   "143494621",
-   "142636113",
-   "143588325",
-   "143588561",
-   "143588849",
-   "143584416",
-   "143585254",
-   "143584247",
-   "143583825",
-   "143583788",
-   "143560506",
-   "143555396",
-   "143543093",
-   "143543868",
-   "143541153",
    "143537664",
    "143538298",
    "140002250",
@@ -2764,7 +2748,23 @@
    "144945204",
    "144945174",
    "144945206",
-   "144944261"
+   "144944261",
+   "144972032",
+   "144971723",
+   "144971059",
+   "144971057",
+   "144971091",
+   "144970137",
+   "144969587",
+   "144971092",
+   "144970116",
+   "144967061",
+   "144958248",
+   "144958344",
+   "144958469",
+   "144957204",
+   "144957477",
+   "144957474"
   ],
   "_ins": "dump|Armagno Nina,Clevenger Marvin Bradford,Kampani Arjun,Klein Frank,Ricupati Agostino,Spice Adam C.",
   "in_zone2": false,
@@ -2974,7 +2974,7 @@
   "_ins": "|Kgil Minchung,Stevens David Todd",
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",

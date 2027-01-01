@@ -129,10 +129,10 @@
   "risk": "LOW",
   "signal": "TRIM",
   "odds": {
-   "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $20 by December 31, 2026?": 0,
+   "Will Chainlink reach $18 by December 31, 2026?": 0,
    "Will Chainlink reach $26 by December 31, 2026?": 0,
-   "Will Chainlink reach $20 in December?": 1
+   "Will Chainlink reach $22 by December 31, 2026?": 0
   },
   "in_zone2": false,
   "below_stop": false,
@@ -148,9 +148,9 @@
   "below_stop": false,
   "macd_day": "2026-12-30"
  },
- "_discovery_t": 1798669765.184469,
+ "_discovery_t": 1798762103.0812545,
  "_report_week": "2026-W53",
- "_export_t": 1798715802.8079138,
+ "_export_t": 1798743284.2677999,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
@@ -171,7 +171,7 @@
   "odds": {
    "Will Sui reach $3.00 before 2027?": 0,
    "Will Sui reach $2.00 before 2027?": 1,
-   "Will Sui reach $1.40 before 2027?": 1,
+   "Will Sui reach $1.40 before 2027?": 0,
    "Will Sui reach $2.50 before 2027?": 1
   },
   "in_zone2": false,
@@ -206,10 +206,10 @@
  },
  "ETH": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "odds": {
    "Will Ethereum reach $10,000 by December 31, 2026?": 0,
    "Will Ethereum reach $7,500 by December 31, 2026?": 0,
@@ -238,7 +238,7 @@
   "signal": "SELL / AVOID",
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-12-13"
+  "macd_day": "2027-01-01"
  },
  "RENDER": {
   "seen_news": [],
@@ -258,8 +258,8 @@
   "signal": "TRIM",
   "odds": {
    "Will XRP reach $8.00 by December 31, 2026?": 0,
-   "Will XRP reach $6.00 by December 31, 2026?": 0,
    "Will XRP reach $4.00 by December 31, 2026?": 0,
+   "Will XRP reach $6.00 by December 31, 2026?": 0,
    "Will XRP reach $5.00 by December 31, 2026?": 0
   },
   "in_zone2": false,
@@ -558,7 +558,7 @@
   },
   "PONS": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -677,7 +677,7 @@
   },
   "ETHFI": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1594,7 +1594,7 @@
   },
   "RITUAL": {
    "seen": true,
-   "bad": true,
+   "bad": false,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1829,6 +1829,13 @@
    "in_sell": false,
    "below": false,
    "hit_t": false
+  },
+  "THETA": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1949,8 +1956,8 @@
   "odds": {
    "Will Hyperliquid dip to $20 by December 31, 2026?": 0,
    "Will Hyperliquid dip to $50 by December 31, 2026?": 0,
-   "Will Hyperliquid reach $100 by December 31, 2026?": 0,
-   "Will Hyperliquid dip to $16 by December 31, 2026?": 0
+   "Will Hyperliquid dip to $16 by December 31, 2026?": 0,
+   "Will Hyperliquid reach $100 by December 31, 2026?": 0
   },
   "macd_day": "2026-12-09"
  },
@@ -1977,8 +1984,8 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
-  "macd_day": "2026-12-08"
+  "signal": "SELL / AVOID",
+  "macd_day": "2027-01-01"
  },
  "LTC": {
   "seen_news": [],
@@ -1998,7 +2005,7 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798743281.4403586,
+ "_saved_t": 1798762148.1859362,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
@@ -2880,7 +2887,7 @@
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "SELL / AVOID",
-  "macd_day": "2026-12-19"
+  "macd_day": "2027-01-01"
  },
  "FIGR": {
   "seen_news": [
@@ -2987,7 +2994,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-11-22"
  }
 }

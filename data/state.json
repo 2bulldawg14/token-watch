@@ -96,7 +96,7 @@
  },
  "INJ": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "hit_below": true,
   "hit_above": false,
@@ -111,12 +111,12 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "TRIM",
+  "signal": "SELL / AVOID",
   "odds": {
-   "Will Solana reach $140 in January?": 1,
+   "Will Solana reach $140 in January?": 0,
    "Will Solana reach $130 December 28-January 3?": 0,
-   "Will Solana reach $100 December 28-January 3?": 0,
-   "Will Solana reach $120 December 28-January 3?": 0
+   "Will Solana reach $120 December 28-January 3?": 0,
+   "Will Solana reach $110 in January?": 1
   },
   "in_zone2": false,
   "below_stop": false,
@@ -135,11 +135,11 @@
   },
   "in_zone2": false,
   "below_stop": false,
-  "macd_day": "2026-12-17"
+  "macd_day": "2027-01-02"
  },
  "ONDO": {
   "seen_news": [],
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "low",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -147,13 +147,13 @@
   "below_stop": false,
   "macd_day": "2026-12-30"
  },
- "_discovery_t": 1798840970.438238,
+ "_discovery_t": 1798884172.1649365,
  "_report_week": "2026-W53",
- "_export_t": 1798841022.1901357,
+ "_export_t": 1798857947.0893612,
  "_tg_offset": 218529305,
  "HBAR": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
@@ -163,7 +163,7 @@
  },
  "SUI": {
   "seen_news": [],
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
   "signal": "TRIM",
@@ -195,9 +195,9 @@
   "signal": "SELL / AVOID",
   "odds": {
    "Will Bitcoin reach $100,000 in January?": 0,
-   "Will Bitcoin reach $70,000 in January?": 1,
-   "Will Bitcoin dip to $40,000 in January?": 36,
-   "Will Bitcoin dip to $25,000 in January?": 2
+   "Will Bitcoin reach $67,500 in January?": 2,
+   "Will Bitcoin dip to $30,000 in January?": 5,
+   "Will Bitcoin dip to $40,000 in January?": 36
   },
   "in_zone2": false,
   "below_stop": false,
@@ -210,10 +210,10 @@
   "risk": "LOW",
   "signal": "SELL / AVOID",
   "odds": {
-   "Will Ethereum reach $2,500 in January?": 2,
+   "Will Ethereum reach $2,500 in January?": 1,
    "Will Ethereum dip to $600 in January?": 1,
-   "Will Ethereum reach $2,400 in January?": 2,
-   "Will Ethereum reach $2,300 in January?": 4
+   "Will Ethereum reach $2,400 in January?": 1,
+   "Will Ethereum reach $2,300 in January?": 3
   },
   "in_zone2": false,
   "below_stop": false,
@@ -234,7 +234,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "in_zone2": false,
   "below_stop": false,
   "macd_day": "2027-01-01"
@@ -440,7 +440,7 @@
   },
   "ZEC": {
    "seen": true,
-   "bad": false,
+   "bad": true,
    "in_sell": false,
    "below": false,
    "hit_t": false
@@ -1842,6 +1842,13 @@
    "in_sell": false,
    "below": false,
    "hit_t": false
+  },
+  "AVNT": {
+   "seen": true,
+   "bad": true,
+   "in_sell": false,
+   "below": false,
+   "hit_t": false
   }
  },
  "CANTON": {
@@ -1929,7 +1936,7 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -1946,7 +1953,7 @@
   "in_zone2": false,
   "below_stop": false,
   "in_zone": false,
-  "rsi_band": "mid",
+  "rsi_band": "low",
   "risk": "LOW",
   "signal": "TRIM",
   "macd_day": "2026-12-18"
@@ -1955,15 +1962,15 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
   "odds": {
-   "Hyperliquid Up or Down - January 1, 9:30PM-9:45PM ET": 0,
-   "Hyperliquid Up or Down - January 1, 9:40PM-9:45PM ET": 0,
+   "Will Hyperliquid hit $100 by September 30, 2027?": 48,
    "Will Hyperliquid hit $100 by December 31, 2027?": 50,
-   "Will Hyperliquid hit $100 by September 30, 2027?": 50
+   "Will Hyperliquid hit $100 by June 30, 2027?": 38,
+   "Will Hyperliquid hit $100 by March 31, 2027?": 30
   },
   "macd_day": "2026-12-09"
  },
@@ -1971,10 +1978,10 @@
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": false,
+  "in_zone": true,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "HOLD",
+  "signal": "TRIM",
   "odds": {
    "Will Zcash reach $2000 by December 31, 2026?": 0,
    "Will Zcash dip to $100 by December 31, 2026?": 0,
@@ -2000,7 +2007,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "LOW",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2026-12-30"
  },
  "_disc_seen": {
@@ -2011,12 +2018,12 @@
   "2Z": 1791006258.8478503,
   "US": 1791081131.4906764
  },
- "_saved_t": 1798857944.5362742,
+ "_saved_t": 1798884221.9402268,
  "QNT": {
   "seen_news": [],
   "in_zone2": false,
   "below_stop": false,
-  "in_zone": true,
+  "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
   "signal": "TRIM",
@@ -2795,7 +2802,7 @@
   "in_zone": false,
   "rsi_band": "mid",
   "risk": "MEDIUM",
-  "signal": "SELL / AVOID",
+  "signal": "TRIM",
   "macd_day": "2027-01-02"
  },
  "XRPN": {
